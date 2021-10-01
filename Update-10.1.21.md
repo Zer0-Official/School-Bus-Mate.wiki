@@ -1,9 +1,9 @@
-### **Welcome to another project update!**
+### Welcome to another project update!
 
 We have a couple of new updates this week! 🎉
 
-Including a **rebranding** of Mr J technologies, yes after careful consideration, we are proud to announce
-a new brand name we are now known as **J.A.V** written as **JAV**. We also have new logos to go along with these new changes which can be 
+Including a **rebranding** of Mr J Technologies, yes after careful consideration, we are proud to announce
+a new brand name we are now known as **J.A.V.** written as **JAV**. We also have new logos to go along with these new changes which can be 
 viewed in the Images folder in the main project!
 
 We also have some more causal updates with the program as we get closer to the completion of the project. 
