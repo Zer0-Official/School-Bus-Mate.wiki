@@ -9,6 +9,6 @@ Make sure you have permission from @Zer0-Official before making pages
 5. Add a closer like "See you again soon" or "Thanks for your support"
 6. At the bottom, add an @ tag with your username for the author.
 7. Create the page.
-8. Go to the wiki home page and edit it. Add a new list item to the top of the updates using this format: * [9/23/2021] (link to the update here)
+8. Go to the wiki home page and edit it. Add a new bullet item to the top of the Framework Fridays list using this format: * [9/23/2021] (link to the update here)
 
 Done! :tada:
